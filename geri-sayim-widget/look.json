@@ -1,0 +1,15 @@
+{
+  "level": 4,
+  "use": "personal",
+  "core": "days left until New Year 1 Jan 2027, the date, live countdown near the end",
+  "asked": "",
+  "theme": true,
+  "build": "trip",
+  "things": ["tear-off wall calendar", "clock at midnight", "fireworks in night sky", "decorated new year tree", "gift box with ribbon", "champagne glass"],
+  "ideas": [
+    {"name": "Tear-off calendar", "body": "a calendar page with red top band and two rings, white page", "holds": "page shows days left big, band shows target date", "detail": "no paper curl or shadow", "own": false, "ground": "#0E1A3A, #D7263D, #FFFFFF, #F4F1EA; dark #0B1226", "type": "rounded", "rows": "none", "fit": 5, "calm": false},
+    {"name": "Midnight clock ring", "body": "gold ring on deep navy, arc fills as the year ends", "holds": "ring share = days of December passed, number of days in the center", "detail": "no clock hands or ticks", "own": false, "ground": "#101B3D, #F2C14E, #FFFFFF; dark #0A1128", "type": "rounded", "rows": "none", "fit": 4, "calm": false},
+    {"name": "Fireworks night", "body": "navy night with a grid of dots, one per day of December, lit dots burst gold", "holds": "dots = days passed and left, today ringed, count big at the left", "detail": "no rays or glow", "own": false, "ground": "#0B1634, #FFC947, #FF5C8A, #FFFFFF; dark #070E22", "type": "rounded", "rows": "none", "fit": 5, "calm": false},
+    {"name": "Plain card", "body": "white card, black big number, gray text, red accent icon", "holds": "number is days left, line under it the date", "detail": "no shapes", "own": false, "ground": "#FFFFFF, #111111, #6B6B6B, #D7263D; dark #1C1C1E", "type": "default", "rows": "none", "fit": 4, "calm": true}
+  ]
+}
